@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\source\\repos\\IotHubToEventHubTriggerFunction\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C0A2ACF-D54E-4FAA-847D-16311348A2AF}|IotHubToEventHubTriggerFunction\\IotHubToEventHubTriggerFunction.csproj|c:\\users\\lenovo\\source\\repos\\iothubtoeventhubtriggerfunction\\iothubtoeventhubtriggerfunction\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C0A2ACF-D54E-4FAA-847D-16311348A2AF}|IotHubToEventHubTriggerFunction\\IotHubToEventHubTriggerFunction.csproj|solutionrelative:iothubtoeventhubtriggerfunction\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C0A2ACF-D54E-4FAA-847D-16311348A2AF}|IotHubToEventHubTriggerFunction\\IotHubToEventHubTriggerFunction.csproj|c:\\users\\lenovo\\source\\repos\\iothubtoeventhubtriggerfunction\\iothubtoeventhubtriggerfunction\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4C0A2ACF-D54E-4FAA-847D-16311348A2AF}|IotHubToEventHubTriggerFunction\\IotHubToEventHubTriggerFunction.csproj|solutionrelative:iothubtoeventhubtriggerfunction\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "local.settings.json",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\IotHubToEventHubTriggerFunction\\IotHubToEventHubTriggerFunction\\local.settings.json",
+              "RelativeDocumentMoniker": "IotHubToEventHubTriggerFunction\\local.settings.json",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\IotHubToEventHubTriggerFunction\\IotHubToEventHubTriggerFunction\\local.settings.json",
+              "RelativeToolTip": "IotHubToEventHubTriggerFunction\\local.settings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-04T02:32:23.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Function1.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\IotHubToEventHubTriggerFunction\\IotHubToEventHubTriggerFunction\\Function1.cs",
+              "RelativeDocumentMoniker": "IotHubToEventHubTriggerFunction\\Function1.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\IotHubToEventHubTriggerFunction\\IotHubToEventHubTriggerFunction\\Function1.cs",
+              "RelativeToolTip": "IotHubToEventHubTriggerFunction\\Function1.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwA8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:31:50.075Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

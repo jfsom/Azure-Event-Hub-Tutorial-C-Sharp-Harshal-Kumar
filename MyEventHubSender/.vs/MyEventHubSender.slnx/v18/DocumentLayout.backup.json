@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\source\\repos\\MyEventHubSender\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5DB06D61-503F-49D0-AC5B-C138B4382C2E}|MyEventHubSender\\MyEventHubSender.csproj|c:\\users\\lenovo\\source\\repos\\myeventhubsender\\myeventhubsender\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DB06D61-503F-49D0-AC5B-C138B4382C2E}|MyEventHubSender\\MyEventHubSender.csproj|solutionrelative:myeventhubsender\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\MyEventHubSender\\MyEventHubSender\\Program.cs",
+              "RelativeDocumentMoniker": "MyEventHubSender\\Program.cs",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\MyEventHubSender\\MyEventHubSender\\Program.cs",
+              "RelativeToolTip": "MyEventHubSender\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:07:58.584Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
